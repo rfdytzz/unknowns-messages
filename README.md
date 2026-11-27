@@ -4,7 +4,7 @@
   <img src="./assets/unknowns-white.png" width="200" alt="Team Logo">
 </p>
 
-<h1 align="center">Unknowns</h1>
+<h1 align="center">Unknowns (ngko lh urg rampung)</h1> 
 
 <p align="center">
   <strong>Say it. Stay unknown.</strong>
